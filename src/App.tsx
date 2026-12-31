@@ -179,30 +179,15 @@ export default function App() {
               ))}
             </div>
           ) : null}
-          <p className="reveal-stage text-xs tracking-[0.16em] text-[#93C5FD]">
-            31 Aralık {targetDate.getFullYear() - 1}{' '}
-            <span aria-hidden="true" className="mx-1.5 text-[#A78BFA]">
-              ·
-            </span>{' '}
-            {targetDate.getFullYear()}’ye Doğru
+          <p className="reveal-stage text-xs tracking-[0.12em] text-[#93C5FD]">
+            Afra, sadece senin için özel hazırladım
           </p>
 
           <h1 className="reveal-stage mt-4 max-w-3xl font-serif text-[clamp(2.5rem,6.5vw,4.85rem)] font-medium leading-[1.06] tracking-[-0.015em] text-[#F1F5FF] [text-wrap:balance]">
-            {isBoxOpen ? (
-              <>
-                Yeni Yılın Kutlu Olsun,{' '}
-                <span className="bg-gradient-to-r from-[#C4B5FD] to-[#93C5FD] bg-clip-text italic text-transparent">
-                  Afra
-                </span>
-              </>
-            ) : (
-              <>
-                Yeni Yıl Sürprizi,{' '}
-                <span className="bg-gradient-to-r from-[#C4B5FD] to-[#93C5FD] bg-clip-text italic text-transparent">
-                  Afra
-                </span>
-              </>
-            )}
+            Yeni Yılın Kutlu Olsun,{' '}
+            <span className="bg-gradient-to-r from-[#C4B5FD] to-[#93C5FD] bg-clip-text italic text-transparent">
+              Afra
+            </span>
           </h1>
 
           {/* Compact Tabular Countdown Clock */}

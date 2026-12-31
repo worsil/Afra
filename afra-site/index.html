@@ -1721,6 +1721,11 @@
     letter-spacing: .08em;
   }
 
+  .tracking-\[0\.12em\] {
+    --tw-tracking: .12em;
+    letter-spacing: .12em;
+  }
+
   .tracking-\[0\.14em\] {
     --tw-tracking: .14em;
     letter-spacing: .14em;
@@ -14378,7 +14383,6 @@ var require_react_jsx_runtime_production = /* @__PURE__ */ __commonJSMin(((expor
 			props: maybeKey
 		};
 	}
-	exports.Fragment = Symbol.for("react.fragment");
 	exports.jsx = jsxProd;
 	exports.jsxs = jsxProd;
 }));
@@ -15365,39 +15369,20 @@ function App() {
 								children: item.text
 							}, item.text))
 						}, skyBurstKey) : null,
-						/* @__PURE__ */ import_jsx_runtime.jsxs("p", {
-							className: "reveal-stage text-xs tracking-[0.16em] text-[#93C5FD]",
-							children: [
-								"31 Aralık ",
-								targetDate.getFullYear() - 1,
-								" ",
-								/* @__PURE__ */ import_jsx_runtime.jsx("span", {
-									"aria-hidden": "true",
-									className: "mx-1.5 text-[#A78BFA]",
-									children: "·"
-								}),
-								" ",
-								targetDate.getFullYear(),
-								"’ye Doğru"
-							]
+						/* @__PURE__ */ import_jsx_runtime.jsx("p", {
+							className: "reveal-stage text-xs tracking-[0.12em] text-[#93C5FD]",
+							children: "Afra, sadece senin için özel hazırladım"
 						}),
-						/* @__PURE__ */ import_jsx_runtime.jsx("h1", {
+						/* @__PURE__ */ import_jsx_runtime.jsxs("h1", {
 							className: "reveal-stage mt-4 max-w-3xl font-serif text-[clamp(2.5rem,6.5vw,4.85rem)] font-medium leading-[1.06] tracking-[-0.015em] text-[#F1F5FF] [text-wrap:balance]",
-							children: isBoxOpen ? /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [
+							children: [
 								"Yeni Yılın Kutlu Olsun,",
 								" ",
 								/* @__PURE__ */ import_jsx_runtime.jsx("span", {
 									className: "bg-gradient-to-r from-[#C4B5FD] to-[#93C5FD] bg-clip-text italic text-transparent",
 									children: "Afra"
 								})
-							] }) : /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [
-								"Yeni Yıl Sürprizi,",
-								" ",
-								/* @__PURE__ */ import_jsx_runtime.jsx("span", {
-									className: "bg-gradient-to-r from-[#C4B5FD] to-[#93C5FD] bg-clip-text italic text-transparent",
-									children: "Afra"
-								})
-							] })
+							]
 						}),
 						/* @__PURE__ */ import_jsx_runtime.jsx("div", {
 							"aria-label": "Yeni yıla kalan süre",
