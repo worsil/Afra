@@ -1,0 +1,6 @@
+{
+  "name": "Afra · Yeni Yıl 2027",
+  "description": "Afra için özel olarak hazırlanmış, 00:00 konfeti kutlamalı yeni yıl sürpriz sitesi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
