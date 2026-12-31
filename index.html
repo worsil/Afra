@@ -16,6 +16,7 @@
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#080B1A" />
+    <style data-base-bg>@layer base{html,body{background:#080B1A;color:#F1F5FF;margin:0;}}</style>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -24,6 +25,20 @@
     />
   </head>
   <body class="bg-[#080B1A] text-[#F1F5FF] antialiased selection:bg-[#8B5CF6]/35 selection:text-[#F1F5FF]">
+    <script data-gh-fallback>
+      (function () {
+        var isGhPages = /(^|\.)github\.io$/i.test(location.hostname);
+        var hasBuiltCss = !!document.querySelector('link[rel="stylesheet"][href*="assets/"]');
+        var hasInlineBundle = !!document.querySelector('style[data-afra-bundle]');
+        if (isGhPages && !hasBuiltCss && !hasInlineBundle) {
+          var p = location.pathname;
+          if (!p.endsWith('/')) p = p.replace(/\/[^/]*$/, '/');
+          if (p.indexOf('/afra-site') === -1) {
+            location.replace(p + 'afra-site/' + location.search + location.hash);
+          }
+        }
+      })();
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
